@@ -1,1 +1,1 @@
-Welcome to the Curso-de-Git wiki!
+Bienvenido al Curso-de-Git wiki!
